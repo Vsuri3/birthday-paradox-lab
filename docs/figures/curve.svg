@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" role="img" aria-label="23 people is enough for a coin flip" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect width="860" height="440" fill="#ffffff"/>
+  <text x="32.0" y="40.0" font-size="19" fill="#191919" text-anchor="start" font-weight="600">23 people is enough for a coin flip</text>
+  <text x="32.0" y="63.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Chance that somebody shares a birthday. Line: exact. Dots: 200,000 random rooms.</text>
+  <line x1="72.0" y1="376.0" x2="800.0" y2="376.0" stroke="#c2c2c2" stroke-width="1"/>
+  <text x="62.0" y="380.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+  <line x1="72.0" y1="305.0" x2="800.0" y2="305.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="62.0" y="309.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">25%</text>
+  <line x1="72.0" y1="234.0" x2="800.0" y2="234.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="62.0" y="238.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">50%</text>
+  <line x1="72.0" y1="163.0" x2="800.0" y2="163.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="62.0" y="167.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">75%</text>
+  <line x1="72.0" y1="92.0" x2="800.0" y2="92.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="62.0" y="96.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100%</text>
+  <text x="72.0" y="398.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+  <text x="176.0" y="398.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">10</text>
+  <text x="280.0" y="398.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">20</text>
+  <text x="384.0" y="398.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">30</text>
+  <text x="488.0" y="398.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">40</text>
+  <text x="592.0" y="398.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">50</text>
+  <text x="696.0" y="398.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">60</text>
+  <text x="800.0" y="398.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">70</text>
+  <text x="436.0" y="422.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">People in the room</text>
+  <path d="M72.0,376.0 L82.4,376.0 L92.8,375.2 L103.2,373.7 L113.6,371.4 L124.0,368.3 L134.4,364.5 L144.8,360.0 L155.2,354.9 L165.6,349.1 L176.0,342.8 L186.4,335.9 L196.8,328.6 L207.2,320.8 L217.6,312.6 L228.0,304.2 L238.4,295.5 L248.8,286.5 L259.2,277.5 L269.6,268.3 L280.0,259.2 L290.4,250.0 L300.8,240.9 L311.2,231.9 L321.6,223.1 L332.0,214.5 L342.4,206.1 L352.8,198.0 L363.2,190.1 L373.6,182.6 L384.0,175.4 L394.4,168.6 L404.8,162.0 L415.2,155.9 L425.6,150.1 L436.0,144.7 L446.4,139.7 L456.8,135.0 L467.2,130.6 L477.6,126.6 L488.0,122.9 L498.4,119.5 L508.8,116.4 L519.2,113.6 L529.6,111.1 L540.0,108.8 L550.4,106.7 L560.8,104.8 L571.2,103.2 L581.6,101.7 L592.0,100.4 L602.4,99.3 L612.8,98.2 L623.2,97.4 L633.6,96.6 L644.0,95.9 L654.4,95.3 L664.8,94.8 L675.2,94.4 L685.6,94.0 L696.0,93.7 L706.4,93.4 L716.8,93.2 L727.2,93.0 L737.6,92.8 L748.0,92.7 L758.4,92.5 L768.8,92.4 L779.2,92.4 L789.6,92.3 L800.0,92.2" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="124.0" cy="368.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="176.0" cy="343.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="228.0" cy="304.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="280.0" cy="259.3" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="332.0" cy="214.9" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="384.0" cy="175.8" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="436.0" cy="145.2" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="488.0" cy="123.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="540.0" cy="108.7" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="592.0" cy="100.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="644.0" cy="95.9" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="696.0" cy="93.6" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="748.0" cy="92.6" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="800.0" cy="92.2" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <line x1="311.2" y1="376.0" x2="311.2" y2="231.9" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <circle cx="311.2" cy="232.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="327.2" y="253.9" font-size="14" fill="#191919" text-anchor="start" font-weight="600">23 people: 50.7%</text>
+  <text x="327.2" y="271.9" font-size="12" fill="#666666" text-anchor="start" font-weight="400">simulated: 50.7%</text>
+</svg>

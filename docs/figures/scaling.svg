@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" role="img" aria-label="Four times the hash values, only twice the items" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect width="860" height="460" fill="#ffffff"/>
+  <text x="32.0" y="40.0" font-size="19" fill="#191919" text-anchor="start" font-weight="600">Four times the hash values, only twice the items</text>
+  <text x="32.0" y="63.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Average items hashed before two collide, 2,000 runs per dot. Measured growth: values to the power 0.49.</text>
+  <line x1="84.0" y1="396.0" x2="690.0" y2="396.0" stroke="#c2c2c2" stroke-width="1"/>
+  <text x="74.0" y="400.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">1</text>
+  <line x1="84.0" y1="324.5" x2="690.0" y2="324.5" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="74.0" y="328.5" font-size="12" fill="#666666" text-anchor="end" font-weight="400">16</text>
+  <line x1="84.0" y1="252.9" x2="690.0" y2="252.9" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="74.0" y="256.9" font-size="12" fill="#666666" text-anchor="end" font-weight="400">256</text>
+  <line x1="84.0" y1="181.4" x2="690.0" y2="181.4" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="74.0" y="185.4" font-size="12" fill="#666666" text-anchor="end" font-weight="400">4,096</text>
+  <line x1="84.0" y1="109.9" x2="690.0" y2="109.9" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="74.0" y="113.9" font-size="12" fill="#666666" text-anchor="end" font-weight="400">65,536</text>
+  <text x="134.5" y="418.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">64</text>
+  <text x="235.5" y="418.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">256</text>
+  <text x="336.5" y="418.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1,024</text>
+  <text x="437.5" y="418.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">4,096</text>
+  <text x="538.5" y="418.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">16,384</text>
+  <text x="639.5" y="418.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">65,536</text>
+  <text x="387.0" y="442.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Possible hash values (log scale)</text>
+  <line x1="84.0" y1="306.6" x2="690.0" y2="92.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M84.0,343.1 L134.5,334.8 L185.0,326.4 L235.5,317.8 L286.0,309.1 L336.5,300.3 L387.0,291.5 L437.5,282.7 L488.0,273.8 L538.5,264.9 L589.0,256.0 L639.5,247.1 L690.0,238.1" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="134.5" cy="334.8" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="134.5" y="358.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">11</text>
+  <circle cx="235.5" cy="317.0" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="235.5" y="341.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">21</text>
+  <circle cx="336.5" cy="300.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="336.5" y="324.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">41</text>
+  <circle cx="437.5" cy="282.6" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="437.5" y="306.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">81</text>
+  <circle cx="538.5" cy="264.5" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="538.5" y="288.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">163</text>
+  <circle cx="639.5" cy="246.4" r="5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="639.5" y="270.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">330</text>
+  <text x="702.0" y="97.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">One item per value</text>
+  <text x="702.0" y="114.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">what you might guess</text>
+  <text x="702.0" y="239.1" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Birthday theory</text>
+  <text x="702.0" y="256.1" font-size="12" fill="#666666" text-anchor="start" font-weight="400">about 1.25 times the root</text>
+</svg>
